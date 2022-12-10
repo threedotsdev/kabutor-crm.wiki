@@ -1,1 +1,1 @@
-All rights reserved by Osxmic 
+All rights reserved by Oxsmic 
